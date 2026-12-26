@@ -1,1 +1,1 @@
-print(:"hheheheh")
+print("hheheheh")
