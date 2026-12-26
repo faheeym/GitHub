@@ -9,5 +9,7 @@ Important Git Commands
 - git push <put the SSH link here from github> <branchName> = Pushes out your changes to github to the specified branch
 - git log = gives you the all the history of recent commits
 <br>
+
 - git pull origin <branchName> = pulls all the current code from github from the specified branch to your local PC
 - git merge dev = merges dev branch with whatever branch you are currently in
+- git checkout <branchName> = allows you to switch your branch
